@@ -1,29 +1,23 @@
-# Duplicate File Detection Script (PowerShell)
+# Automation Scripts (PowerShell & Bash)
 
 ## Purpose
-This script was created as a learning exercise to practice automation and evidence gathering using PowerShell. It scans a directory and its subdirectories, calculates file hashes, and identifies duplicate files.
+This repository contains small automation scripts written in PowerShell (Windows) and Bash (Linux/Ubuntu). They were created as learning exercises to practice scripting, automation, and evidence gathering across different operating systems.
 
-## What it does
-- Prompts the user for a directory path.
-- Validates that the path exists.
-- Recursively scans all files in the directory.
-- Uses file hashes to detect duplicates.
-- Outputs either:
-  - "No duplicate files found."
-  - Or a list of duplicate file paths.
+## Scripts
+- **PowerShell: Duplicate File Detection**
+  - Scans a directory for duplicate files using file hashes.
+  - Useful for identifying redundant storage and ensuring compliance with file management policies.
+
+- **Bash: File Permission Checker**
+  - Validates input, checks if a file exists, and prints its permissions in long format.
+  - Helps system administrators quickly review file access rights.
 
 ## Relevance
-Duplicate files can waste storage and create compliance risks if outdated or redundant versions remain in systems. Automating this check demonstrates:
-- **Automation**: Reduces manual effort by scripting repetitive tasks.
-- **System awareness**: Shows how to interact with file systems programmatically.
-- **Evidence gathering**: Produces clear output that can be used in audits or control testing.
-
-## Tools Used
-- PowerShell (Windows scripting language)
-- Built-in cmdlets: `Get-ChildItem`, `Get-FileHash`, `Group-Object`, `Where-Object`
+Automation scripts like these demonstrate:
+- **Cross-platform skills**: Ability to work in both Windows and Linux environments.
+- **Efficiency**: Reducing manual effort by scripting repetitive tasks.
+- **Evidence gathering**: Producing clear outputs that can support IT controls, audits, and compliance checks.
 
 ## Notes
-This is a simple automation script designed for learning. In practice, similar scripts can be extended to:
-- Generate reports for compliance teams.
-- Integrate with monitoring tools.
-- Support IT control functions by validating file integrity and storage usage.
+These are simple learning projects, but they highlight how scripting can support IT control functions by automating routine checks and validations.
+
